@@ -1,0 +1,8 @@
+# repository owner (e.g. your name)
+owner=Hans Verkuil
+# repository description
+desc=edid-decode utility
+# Link to the project home page
+homepage=https://linuxtv.org
+# turn off .tar.gz snapshots for this repository
+snapshots=1
